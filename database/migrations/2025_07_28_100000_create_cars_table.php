@@ -19,9 +19,9 @@ return new class extends Migration
             $table->foreignId('car_model_id')->nullable()->constrained()->onDelete('set null');
             $table->year('model_year');
             $table->date('license_expire_date')->nullable(); // License Valid To
-            $table->string('location')->nullable(); // Nasr City...
-            $table->string('description')->nullable();
-            $table->string('vehicle_category')->nullable();
+            $table->json('location')->nullable(); // Nasr City...
+            $table->json('description')->nullable();
+            $table->json('vehicle_category')->nullable();
 
             // Vehicle specifications
             $table->foreignId('body_style_id')->nullable()->constrained()->onDelete('set null'); // SUV, Sedan, Hatchback, etc.

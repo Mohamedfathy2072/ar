@@ -40,9 +40,21 @@
                                         <div class="col-md-4"><strong>Year:</strong> {{ $car['model_year'] }}</div>
                                         <div class="col-md-4"><strong>License Valid Until:</strong>
                                             {{ $car['license_valid_until'] }}</div>
-                                        <div class="col-md-4"><strong>Color:</strong> {{ $car['appearance']['color'] }}
+                                        <div class="col-md-4"><strong>Color (AR):</strong> {{ $car['appearance']['color_ar'] ?? '' }}
                                         </div>
-                                        <div class="col-md-4"><strong>Location:</strong> {{ $car['appearance']['location'] }}
+                                        <div class="col-md-4"><strong>Color (EN):</strong> {{ $car['appearance']['color_en'] ?? '' }}
+                                        </div>
+                                        <div class="col-md-4"><strong>Location (AR):</strong> {{ $car['appearance']['location_ar'] ?? '' }}
+                                        </div>
+                                        <div class="col-md-4"><strong>Location (EN):</strong> {{ $car['appearance']['location_en'] ?? '' }}
+                                        </div>
+                                        <div class="col-md-4"><strong>Description (AR):</strong> {{ $car['appearance']['description_ar'] ?? '' }}
+                                        </div>
+                                        <div class="col-md-4"><strong>Description (EN):</strong> {{ $car['appearance']['description_en'] ?? '' }}
+                                        </div>
+                                        <div class="col-md-4"><strong>Vehicle Category (AR):</strong> {{ $car['appearance']['vehicle_category_ar'] ?? '' }}
+                                        </div>
+                                        <div class="col-md-4"><strong>Vehicle Category (EN):</strong> {{ $car['appearance']['vehicle_category_en'] ?? '' }}
                                         </div>
                                         <div class="col-md-4"><strong>Size:</strong>
                                             {{ $car['appearance']['size']['formate'] ?? 'N/A' }}</div>

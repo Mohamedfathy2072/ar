@@ -48,7 +48,6 @@ class VideoController extends Controller
 
             'video' => 'required|video|mimes:mp4,mov,avi,wmv'
         ]);
-        dd($validate->fails(), $validate->errors());
         if ($validate->fails()) {
             return redirect()->back()->withErrors($validate)->withInput();
         }

@@ -250,7 +250,18 @@ class CarRepository implements CarRepositoryInterface
                 'en' => $carData['color_en'],
                 'ar' => $carData['color_ar']
             ] : [],
-            'location'              => isset($carData['location']) ? $carData['location'] : '',
+            'location'              => !empty($carData['location_en']) ? [
+                'en' => $carData['location_en'],
+                'ar' => $carData['location_ar']
+            ] : [],
+            'vehicle_category'     => !empty($carData['vehicle_category_en']) ? [
+                'en' => $carData['vehicle_category_en'],
+                'ar' => $carData['vehicle_category_ar']
+            ] : [],
+            'description'     => !empty($carData['description_en']) ? [
+                'en' => $carData['description_en'],
+                'ar' => $carData['description_ar']
+            ] : [],
             'engine_type_id'        => !empty($carData['engine_type']) ? (int) $carData['engine_type'] : null,
             'engine_capacity_cc'    => !empty($carData['engine_capacity']) ? (int) $carData['engine_capacity'] : null,
             'mileage'               => !empty($carData['mileage']) ? (int) $carData['mileage'] : null,
@@ -269,6 +280,7 @@ class CarRepository implements CarRepositoryInterface
             'trim_id'               => !empty($carData['trim']) ? (int) $carData['trim'] : null,
             'owner_id'              => auth()->user() instanceof Admin ? 1 : auth()->user()->id
         ];
+        
         $newCar = Car::create($carDetails);
         // Handle features
         if (!empty($carData['features'])) {

@@ -43,7 +43,7 @@ class Car extends Model
         'payment_option'
     ];
 
-    public $translatable = ['color','refurbishment_status'];
+    public $translatable = ['color','refurbishment_status', 'description', 'location', 'vehicle_category'];
 
     // protected $casts = [
     //     'refurbishment_status' => RefurbishmentStatus::class,

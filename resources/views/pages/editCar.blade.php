@@ -148,7 +148,7 @@
                                                     name="max_fuel_economy" placeholder="Max Fuel Economy"
                                                     value="{{ old('performance', $car['performance']['fuel_economy']['max']) }}">
                                             </div>
-                                            {{-- @dd($car) --}}
+
                                             <div class="col-md-4">
                                                 <label for="inputColorAR" class="form-label">Color (AR)</label>
                                                 <input type="text" class="form-control" id="exampleColorInputAR"
@@ -163,12 +163,47 @@
                                                     name="color_en" title="Choose your color en"
                                                     value="{{ old('appearance', $car['appearance']['color_en'] ?? '') }}">
                                             </div>
+                                            <div class="col-md-4">
+                                                <label for="inputLocationAR" class="form-label">Location (AR)</label>
+                                                <input type="text" class="form-control" id="exampleLocationInputAR"
+                                                    name="location_ar" title="Choose your location ar"
+                                                    value="{{ old('appearance', $car['appearance']['location_ar'] ?? '') }}">
+                                            </div>
+
 
                                             <div class="col-md-4">
-                                                <label for="inputLocation" class="form-label">Location</label>
-                                                <input type="text" class="form-control" id="exampleLocationInput"
-                                                    name="location" title="Enter your location"
-                                                    value="{{ old('appearance', $car['appearance']['location'] ?? '') }}">
+                                                <label for="inputLocationEN" class="form-label">Location (EN)</label>
+                                                <input type="text" class="form-control" id="exampleLocationInputEN"
+                                                    name="location_en" title="Choose your location en"
+                                                    value="{{ old('appearance', $car['appearance']['location_en'] ?? '') }}">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label for="inputDescriptionAR" class="form-label">Description (AR)</label>
+                                                <input type="text" class="form-control" id="exampleDescriptionInputAR"
+                                                    name="description_ar" title="Choose your description ar"
+                                                    value="{{ old('appearance', $car['appearance']['description_ar'] ?? '') }}">
+                                            </div>
+
+
+                                            <div class="col-md-4">
+                                                <label for="inputDescriptionEN" class="form-label">Description (EN)</label>
+                                                <input type="text" class="form-control" id="exampleDescriptionInputEN"
+                                                    name="description_en" title="Choose your description en"
+                                                    value="{{ old('appearance', $car['appearance']['description_en'] ?? '') }}">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label for="inputVehicleCategoryAR" class="form-label">Vehicle Category (AR)</label>
+                                                <input type="text" class="form-control" id="exampleVehicleCategoryInputAR"
+                                                    name="vehicle_category_ar" title="Choose your vehicle category ar"
+                                                    value="{{ old('appearance', $car['appearance']['vehicle_category_ar'] ?? '') }}">
+                                            </div>
+
+
+                                            <div class="col-md-4">
+                                                <label for="inputVehicleCategoryEN" class="form-label">Vehicle Category (EN)</label>
+                                                <input type="text" class="form-control" id="exampleVehicleCategoryInputEN"
+                                                    name="vehicle_category_en" title="Choose your vehicle category en"
+                                                    value="{{ old('appearance', $car['appearance']['vehicle_category_en'] ?? '') }}">
                                             </div>
                                         </div>
 

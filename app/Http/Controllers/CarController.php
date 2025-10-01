@@ -34,7 +34,6 @@ class CarController extends Controller
     public function store(CreateCarRequest $request)
     {
         $carData = $request->validated();
-
         try {
             $newCar = $this->carService->addNewCar($carData);
             if (request()->expectsJson())

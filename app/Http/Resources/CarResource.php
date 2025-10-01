@@ -151,9 +151,16 @@ class CarResource extends JsonResource
             // Physical attributes
             'appearance' => [
                 'color' => $this->resource->color ?? '',
-                'color_en' => $this->resource->getTranslation('color', 'en'),
-                'color_ar' => $this->resource->getTranslation('color', 'ar'),
                 'location' => $this->resource->location ?? '',
+                'description' => $this->resource->description ?? '',
+                'color_en' => $this->resource->getTranslation('color', 'en') ?? '',
+                'color_ar' => $this->resource->getTranslation('color', 'ar') ?? '',
+                'location_en' => $this->resource->getTranslation('location', 'en') ?? '',
+                'location_ar' => $this->resource->getTranslation('location', 'ar') ?? '',
+                'description_en' => $this->resource->getTranslation('description', 'en') ?? '',
+                'description_ar' => $this->resource->getTranslation('description', 'ar') ?? '',
+                'vehicle_category_en' => $this->resource->getTranslation('vehicle_category', 'en') ?? '',
+                'vehicle_category_ar' => $this->resource->getTranslation('vehicle_category', 'ar') ?? '',
                 'size' => $this->resource->size ? [
                     'id' => (int) $this->resource->size->id,
                     'length' => $this->resource->size->length,

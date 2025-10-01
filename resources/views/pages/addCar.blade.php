@@ -136,9 +136,30 @@
                                             <input type="text" class="form-control" id="exampleColorInputEN" name="color_en" title="Choose your color en">
                                         </div>
                                         <div class="col-md-4">
-                                            <label for="inputLocation" class="form-label">Location</label>
-                                            <input type="text" class="form-control" id="inputLocation" name="location" title="Enter your location">
+                                            <label for="inputLocationAR" class="form-label">Location (AR)</label>
+                                            <input type="text" class="form-control" id="inputLocationAR" name="location_ar" title="Enter your location">
                                         </div>
+                                        <div class="col-md-4">
+                                            <label for="inputLocationEN" class="form-label">Location (EN)</label>
+                                            <input type="text" class="form-control" id="inputLocationEN" name="location_en" title="Enter your location">
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="inputDescriptionEN" class="form-label">Description (EN)</label>
+                                            <input type="text" class="form-control" id="inputDescriptionEN" name="description_en" title="Enter your description">
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="inputDescriptionAR" class="form-label">Description (AR)</label>
+                                            <input type="text" class="form-control" id="inputDescriptionAR" name="description_ar" title="Enter your description">
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="inputVehicleCategoryEN" class="form-label">Vehicle Category (EN)</label>
+                                            <input type="text" class="form-control" id="inputVehicleCategoryEN" name="vehicle_category_en" title="Enter vehicle category">
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="inputVehicleCategoryAR" class="form-label">Vehicle Category (AR)</label>
+                                            <input type="text" class="form-control" id="inputVehicleCategoryAR" name="vehicle_category_ar" title="Enter vehicle category">
+                                        </div>
+
                                     </div>
 
                                     <div class="row g-3">
